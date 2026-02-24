@@ -1,0 +1,23 @@
+
+  ╔═══════════════════════════════════════════╗
+  ║       One-Click Claude Droplet            ║
+  ╚═══════════════════════════════════════════╝
+
+  Tools:  claude | node | bun | git | tmux
+  Disk:   100 GB  |  RAM: 8 GB  |  CPU: 2 vCPU
+
+  Quick Start:
+    cd ~/projects
+    git clone <repo-url>
+    cd <repo>
+    claude
+
+  Aliases:
+    c             → claude
+    update-claude → update Claude Code CLI
+    projects      → cd ~/projects
+
+  Session:  tmux auto-attaches on login.
+            Disconnect anytime — your work persists.
+            Reattach manually: tmux attach -t main
+

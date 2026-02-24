@@ -1,0 +1,17 @@
+# Packer
+*.pkr.hcl.lock.hcl
+packer_cache/
+
+# Secrets
+.env
+*.credentials
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
